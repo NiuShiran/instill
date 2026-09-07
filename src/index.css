@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* 基础底色：深空主题（视觉规范见指南 7.1 色板，实现阶段填充完整通道纪律） */
+body {
+  background-color: #0a0e17;
+  color: #cbd5e1;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+}

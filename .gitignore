@@ -1,6 +1,30 @@
 # 项目配置目录
 .trae/
 
+# 依赖与构建产物
+node_modules/
+dist/
+*.local
+
+# 环境变量
+.env
+.env.*
+
+# 日志
+npm-debug.log*
+pnpm-debug.log*
+logs/
+
+# 编辑器
+.vscode/
+.idea/
+
+# TypeScript 增量缓存
+*.tsbuildinfo
+
+# 测试覆盖率
+coverage/
+
 # 操作系统
 Thumbs.db
 .DS_Store
